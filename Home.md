@@ -1,42 +1,16 @@
-# Welcome
+# Acteam #
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+##  Project Framing ##
 
-## Wiki features
+The goal of the project is to develop a network of non-profit organization (NPO) where people who are interested in being apart or want to collaborate in any kind of activities can send their application to the organization.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+## Project Description ##
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+This project appears because of the lack of information regarding the non-profit organizations that exists in Porto, like in the rest of the country. So this project tries to correct this issue by creating a easy form of access to the organizations,  their area of expertise, their geographical proximity and their role in the society. 
 
-Go ahead and try:
+By this, we create the possibility for organizations to create a exposition page on the platform to show to the world their activities and their role in the improvement of the surrounding region and/or their commitment on making the world a better place. The NPO's will have the possibility to create recruitment stages, with the goal to integrate new people in the board of members, and for some sporadic events that needs a special larger number of volunteers for a temporary amount of time.
 
-```
-$ git clone https://jpdias@bitbucket.org/jpdias/acteam.git/wiki
-```
+With this project we want to shorten the distance between the people who want to contribute for a better tomorrow and the organizations that try to accomplish this. We specially try to make this in the easiest way possible so that people can easily find organizations that are near them and that match their areas of interest, and apply to this opportunities given by the organization.
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+So,
+#### *Be active. Be useful. Be a team.* ####
