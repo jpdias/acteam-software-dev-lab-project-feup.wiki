@@ -33,6 +33,8 @@
 
 * As a **member** i want to edit my profile so that i can customize it and add all the information i find necessary.
 
+* As a **member** i want to be able to delete my account so that i can delete my profile from the system.
+
 **OrganziationAdmins:** 
 
 * As an **organizationAdmin** i want to create events (with or without restrictions of profiles) so that i will be able to find volunteers for that event.
@@ -46,6 +48,8 @@
 * As an **organizationAdmin** i want to manage my organizations' personnel so that i can be aware of the members of my organization's who are register in the system.
 
 * As an **organizationAdmin** i want to be able to promote my events and/or organization so that i can get access to a larger audience.
+
+* As an **organizationAdmin** i want to be able to delete my page/account so that i can close my organizations' profile.
 
 **Administrator:**
 
