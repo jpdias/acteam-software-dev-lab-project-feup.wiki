@@ -8,12 +8,17 @@
 
 ## User Stories ##
 
+
 **Authentication: **
 
 * **US11** - As a **visitor** i want to create a members account so that i can get access to the membership's features.
 * **US12** - As a **visitor** i want to create an organizations account so that i can get access to the features of having an organization account.
 * **US13** - As a **visitor** i want to be able to login so that i can access my account.
 * **US21** - As a **member** i want to logout so that i can exit safely from the system.
+
+
+**Administration: **
+
 * **US42** - As an **administrator** i want to validate an organization account so that i can guarantee it is authentic.
 * **US43** - As an **administrator** i want to be able to delete accounts that fail to follow the website's rules so that i can make the application more reliable.
 
