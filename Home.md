@@ -1,3 +1,4 @@
+[TOC]
 # Acteam #
 
 ##  Project Framing ##
