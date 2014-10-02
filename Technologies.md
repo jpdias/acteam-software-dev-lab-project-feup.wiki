@@ -6,7 +6,7 @@ For this project we use the following technologies:
     * [Hogan.js](http://twitter.github.io/hogan.js/)
     * [Bootstrap](http://getbootstrap.com/)
 
-For the front end of the system the technologies chosen are Hogan.js and Bootstrap. The reason for opting by Bootstrap is because its like a standard in the web, with larger resources and community and it was developed by Twitter. On the other hand we chosen to use Hogan.js because it was created by Twitter too, and it works as a compiler for the [Mustache](http://mustache.github.io/) templating language that its characterize by being logic-less.
+For the front end of the system, the technologies chosen are Hogan.js and Bootstrap. The reason for opting Bootstrap is because its like a standard in the web, with larger resources and community and it was developed by Twitter. On the other hand we chosen to use Hogan.js because it was created by Twitter too, and it works as a compiler for the [Mustache](http://mustache.github.io/) templating language that its characterize by being logic-less.
 
 * Back end
     * [MongoDB](https://www.mongodb.com/)
@@ -15,4 +15,4 @@ For the front end of the system the technologies chosen are Hogan.js and Bootstr
          * [Mongoose ODM](http://mongoosejs.com)
          * [Passport](http://passportjs.org/)
 
-In the back end we opted by using Node.js due to the everything being asynchronous by default and by the easy and recommended integration with the MongoDB, a No-SQL database, that stores everything as JSON (JavaScript Object Notation). For managing the *routes*  we use Express, for the authentications we use Passport and for Node.js - MongoDB connection we use Mongoose, that give us the possibility of define data schematics.
+In the back end, we opted to use Node.js due to everything being done asynchronously by default. Other point in favor of this technology is the fact that it's easy and is recommended because of the great integration with the MongoDB, a No-SQL database, that stores everything as JSON (JavaScript Object Notation). For managing the *routes*  we use Express, for the authentications we use Passport and for Node.js - MongoDB connection we use Mongoose, that give us the possibility to define data schematics.
