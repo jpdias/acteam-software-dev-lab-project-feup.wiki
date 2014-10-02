@@ -26,7 +26,7 @@
 **Events: **
 
 * **US23** - As a **member** i want to be able to candidate to an organization's sporadic event so that i can get a chance to be apart of that event.
-* **US31** - As an **organizationAdmin** i want to create events (with or without restrictions of profiles) so that i will be able to find volunteers for that event.
+* **US31** - As an **organizationAdmin** i want to create events (with or without restrictions of profiles), with information regarding the events' name and its schedule, so that i will be able to find volunteers for that event.
 * **US36** - As an **organizationAdmin** i want to be able to promote my events and/or organization so that i can get access to a larger audience.
 * **US41** - As an **administrator** i want to be able to accept a promotional request so that i can add to the promoted list of events/organizations.
 
