@@ -15,33 +15,41 @@
 
 **Visitors:**
 
-* As a **visitor** i want to be able to login so that i can access my account.
-
 * As a **visitor** i want to create a members account so that i can get access to the membership's features.
 
 * As a **visitor** i want to create an organizations account so that i can get access to the features of having an organization account.
-	
+
+* As a **visitor** i want to be able to login so that i can access my account.
+
 **Members:**  
 
 * As a **member** i want to logout so that i can exit safely from the system.
 
 * As a **member** i want to be able to candidate to an organization's recruitment stage so that i can get a chance to enroll.
 
+* As a **member** i want to be able to candidate to an organization's sporadic event so that i can get a chance to be apart of that event.
+
 * As a **member** i want to annex my curriculum so that i can show my skills.
 
-* As a **member** i want to edit my profile so that i can customize it.
+* As a **member** i want to edit my profile so that i can customize it and add all the information i find necessary.
 
 **OrganziationAdmins:** 
 
-* As an **organizationAdmin** i want to create events so that i will be able to promote my organization.
+* As an **organizationAdmin** i want to create events (with or without restrictions of profiles) so that i will be able to find volunteers for that event.
 
-* As an **organizationAdmin** i want to be able to start a recruitment stage so that i can find an adequate person for an event or for enrolling for the organization.
+* As an **organizationAdmin** i want to be able to start a recruitment stage (with or without restrictions of profiles) so that i can find an adequate person for enrolling on an organization.
 
-* As an **organizationAdmin** i want to edit the organizations profile so that i can customize it.
+* As an **organizationAdmin** i want to edit my organizations' profile so that i can customize it.
 
-* As an **organizationAdmin** i want to accept an enrollment so that the chosen person can be a part of the team.
+* As an **organizationAdmin** i want to view and accept/reject an enrollment so that i can see if the candidate is suitable for being part of the team.
+
+* As an **organizationAdmin** i want to manage my organizations' personnel so that i can be aware of the members of my organization's who are register in the system.
+
+* As an **organizationAdmin** i want to be able to promote my events and/or organization so that i can get access to a larger audience.
 
 **Administrator:**
+
+* As an **administrator** i want to be able to accept a promotional request so that i can add to the promoted list of events/organizations.
 
 * As an **administrator** i want to validate an organization account so that i can guarantee it is authentic.
 
