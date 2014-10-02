@@ -1,0 +1,1 @@
+Definição do processo de desenvolvimento (falar em SCRUM, tamanho das iterações, pair programming se quiserem, local de trabalho, etc. )
