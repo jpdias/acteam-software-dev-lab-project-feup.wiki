@@ -15,6 +15,8 @@
 * **US12** - As a **visitor** i want to create an organizations account indicating its name, address, phone number, password and email so that i can get access to the features of having an organization account.
 * **US13** - As a **visitor** i want to be able to login by using my email and password so that i can access my account.
 * **US21** - As a **member** i want to logout so that i can exit safely from the system.
+* **US27** - As a **member** i want to reset my password by indicating my email so that i can recovery my account.
+* **US30** - As a **organizationAdmin** i want to reset my password by indicating my email so that i can recovery my account.
 
 
 **Administration: **
