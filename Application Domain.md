@@ -1,12 +1,12 @@
 ## Application Domain ##
 
-### Why? ###
+### Why are we building this? ###
 
-The idea for this application has born by the evaluation of the current socioeconomic state of our country (Portugal) and the world. We live in a time where there is a big need for inter-cooperation between the people. We spotted this problem and after a little research we found that there wasn't a good solution. The people who wanted to contribute to the good of others don't often get to fulfill their wishes due to the lack of a good platform that reunites all the information and contacts they need.
+The idea for this application was born by the evaluation of the current socioeconomic state of our country (Portugal) and the world. We live in a time where there is a big need for inter-cooperation between people. We spotted this problem and after a little research we found that there wasn't a good solution to gather people towards a greater good. The people who wanted to contribute to the good of others don't often get to fulfill their wishes due to the lack of a good platform that reunites all the information and contacts they need.
 
 ![voluntariado.jpg](https://bitbucket.org/repo/jbM4Mn/images/4098553972-voluntariado.jpg)
 
+### For who? ###
 
-### How? ###
- 
-### Who? ###
+There are a great amount of people interested in helping others, but every person has different preferences and different ways to help others. For example, some people want to help improving the future using technologies, others like to help homeless people with gathering and distribution of goods like food. The target audience of this platform are this people who want to make the world a better place *for free*.
+
