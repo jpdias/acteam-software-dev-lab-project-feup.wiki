@@ -23,4 +23,6 @@ For hosting the MongoDB database we use [MongoLab](http://mongolab.com/) with th
 
 ## Version Control System ##
 
-     * [Git](http://git-scm.com/)
+* [Git](http://git-scm.com/)
+
+With Git its more easy to collaborate and work as a team due to the possibility of using different branch and later merge them into a single one.
