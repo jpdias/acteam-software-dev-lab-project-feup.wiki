@@ -10,6 +10,8 @@
 
 # Acteam #
 
+![acteam.png](https://bitbucket.org/repo/jbM4Mn/images/2014040712-acteam.png)
+
 ##  Project Framing ##
 
 The goal of the project is to develop a network of non-profit organization (NPO) where people who are interested in being apart or want to collaborate in any kind of activities can send their application to the organization.
