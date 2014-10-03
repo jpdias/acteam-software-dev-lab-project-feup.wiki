@@ -1,5 +1,4 @@
-Definição do processo de desenvolvimento (falar em SCRUM(geral), tamanho das iterações, pair programming se quiserem(cada front end/ back end, mas com breefings gerais, branchs), local de trabalho, reunioes(semanais nas salas de estudo ou na sala do nucleo do IEEE etc. )
-
+![Scrum_process.png](https://bitbucket.org/repo/jbM4Mn/images/3223583843-Scrum_process.png)
 
 We are using Scrum to help with the project development due to the fact that it is a simple framework for effective team collaboration on complex projects.
 
