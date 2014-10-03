@@ -2,13 +2,13 @@
 
 For this project we use the following technologies:
 
-* Front end
+## Front end ##
     * [Hogan.js](http://twitter.github.io/hogan.js/)
     * [Bootstrap](http://getbootstrap.com/)
 
 For the front end of the system, the technologies chosen are Hogan.js and Bootstrap. The reason for opting Bootstrap is because its like a standard in the web, with larger resources and community and it was developed by Twitter. On the other hand we chosen to use Hogan.js because it was created by Twitter too, and it works as a compiler for the [Mustache](http://mustache.github.io/) templating language that its characterize by being logic-less.
 
-* Back end
+## Back end ##
     * [MongoDB](https://www.mongodb.com/)
     * [Node.js](http://nodejs.org/)
          * [Express](http://expressjs.com)
@@ -19,5 +19,5 @@ In the back end, we opted to use Node.js due to everything being done asynchrono
 
 For hosting the MongoDB database we use [MongoLab](http://mongolab.com/) with the objective of everyone in the team can work in the same DB. Additionally any conflicts are easily handled by MongoDB and easily corrected later by anyone in the team.
 
-* Version Control System
+## Version Control System ##
      * [Git](http://git-scm.com/)
