@@ -22,7 +22,7 @@
 **Administration: **
 
 * **US42** - As an **administrator** I want to validate an organization account so that i can guarantee it is authentic.
-* **US43** - As an **administrator** I want to be able to delete accounts that fail to follow the website's rules so that i can make the application more reliable.
+* **US43** - As an **administrator** I want to be able to delete accounts that fail to follow the website rules so that i can make the application more reliable.
 
 
 **Events: **
