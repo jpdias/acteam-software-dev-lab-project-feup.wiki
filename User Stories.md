@@ -27,7 +27,7 @@
 
 **Events: **
 
-* **US23** - As a **member** I want to be able to candidate to an organization's sporadic event so that i can get a chance to be apart of that event.
+* **US23** - As a **member** I want to be able to apply to an organization's sporadic event so that i can get a chance to be apart of that event.
 * **US31** - As an **organizationAdmin** I want to create events with information regarding the events' name and its schedule, so that i will be able to find volunteers for that event.
 * **US38** - As an **organizationAdmin** I want to add restrictions of profiles to my events so that only people that i find adequate can enroll.
 * **US36** - As an **organizationAdmin** I want to be able to promote my events and/or organization by sending a request  to the system administration team so that i can get access to a larger audience.
@@ -36,7 +36,7 @@
 
 **Recruitment Stages: **
 
-* **US22** - As a **member** I want to be able to candidate to an organization's recruitment stage so that i can get a chance to enroll.
+* **US22** - As a **member** I want to be able to apply to an organization's recruitment stage so that i can get a chance to enroll.
 * **US32** - As an **organizationAdmin** I want to be able to start a recruitment stage so that i can find people who are interested in the organization.
 * **US39** - As an **organizationAdmin** I want to be able to add profile restrictions to the recruitment stage so that i can find an adequate person for enrolling on the organization.
 * **US34** - As an **organizationAdmin** I want to view and accept/reject an enrollment so that i can see if the candidate is suitable for being part of the team.
