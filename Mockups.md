@@ -22,7 +22,7 @@
 
 ![orgprofile.png](https://bitbucket.org/repo/jbM4Mn/images/4063549886-orgprofile.png)
 
-**Management Page**
+**Management Page - My Recruitments**
 
 ![recruit.png](https://bitbucket.org/repo/jbM4Mn/images/2780329846-recruit.png)
 
