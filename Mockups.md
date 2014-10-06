@@ -26,7 +26,7 @@
 
 ![recruit.png](https://bitbucket.org/repo/jbM4Mn/images/2780329846-recruit.png)
 
-**Management Page - Members**
+**Members page**
 
 ![members.png](https://bitbucket.org/repo/jbM4Mn/images/2948958062-members.png)
 
