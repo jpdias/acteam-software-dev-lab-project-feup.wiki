@@ -30,10 +30,6 @@
 
 ![members.png](https://bitbucket.org/repo/jbM4Mn/images/2948958062-members.png)
 
-**Members page**
-
-![board.png](https://bitbucket.org/repo/jbM4Mn/images/1765898279-board.png)
-
 **Management Page - My Events**
 
 ![events.png](https://bitbucket.org/repo/jbM4Mn/images/348193370-events.png)
@@ -41,3 +37,7 @@
 **Management Page - My Promotes**
 
 ![promote.png](https://bitbucket.org/repo/jbM4Mn/images/409289609-promote.png)
+
+**Members page**
+
+![board.png](https://bitbucket.org/repo/jbM4Mn/images/1765898279-board.png)
