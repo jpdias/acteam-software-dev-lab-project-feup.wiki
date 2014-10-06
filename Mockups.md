@@ -26,11 +26,11 @@
 
 ![recruit.png](https://bitbucket.org/repo/jbM4Mn/images/2780329846-recruit.png)
 
-**Members page**
+**Management Page - My Members**
 
 ![members.png](https://bitbucket.org/repo/jbM4Mn/images/2948958062-members.png)
 
-**Management Page - My Members**
+**Members page**
 
 ![board.png](https://bitbucket.org/repo/jbM4Mn/images/1765898279-board.png)
 
