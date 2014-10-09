@@ -44,12 +44,13 @@
 
 **Profile Management: **
 
-* **US24** - As a **member** I want to annex my curriculum so that i can show my skills.
-* **US25** - As a **member** I want to edit my profiles' information so that i can customize it.
-* **US26** - As a **member** I want to be able to delete my account so that i can remove my profile from the system.
-* **US33** - As an **organizationAdmin** I want to edit my organization's profile, namely the headers, footers and color schemes so that i can customize it.
-* **US35** - As an **organizationAdmin** I want to manage my organization's personnel so that i can be aware of the members of my organization's who are registered in the system.
-* **US37** - As an **organizationAdmin** I want to be able to delete my page/account so that i can close my organizations' profile.
+* **US24** - As a **member** I want to annex my curriculum so that I can show my skills.
+* **US25** - As a **member** I want to edit my profiles' information so that I can customize it.
+* **US28** - As a **member** I want to view my profiles' information so that I see it.
+* **US26** - As a **member** I want to be able to delete my account so that I can remove my profile from the system.
+* **US33** - As an **organizationAdmin** I want to edit my organization's profile, namely the headers, footers and color schemes so that I can customize it.
+* **US35** - As an **organizationAdmin** I want to manage my organization's personnel so that I can be aware of the members of my organization's who are registered in the system.
+* **US37** - As an **organizationAdmin** I want to be able to delete my page/account so that I can close my organizations' profile.
 
 
 **Searching: **
