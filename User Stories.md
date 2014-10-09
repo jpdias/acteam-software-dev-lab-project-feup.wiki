@@ -51,7 +51,7 @@
 * **US33** - As an **organizationAdmin** I want to edit my organization's profile, namely the headers, footers and color schemes so that I can customize it.
 * **US35** - As an **organizationAdmin** I want to manage my organization's personnel so that I can be aware of the members of my organization's who are registered in the system.
 * **US37** - As an **organizationAdmin** I want to be able to delete my page/account so that I can close my organizations' profile.
-* **US30** - As a **organizationAdmin** I want to view my organization profile so that I can see it.
+* **US301** - As a **organizationAdmin** I want to view my organization profile so that I can see it.
 
 
 **Searching: **
