@@ -1,4 +1,4 @@
-##**[M01: Front Page](https://bitbucket.org/jpdias/acteam-t05g01/wiki/Mockups#m01front_page) **##
+#  Front Page
 
 ![homescreen.jpg.png](https://bitbucket.org/repo/jbM4Mn/images/325727320-homescreen.jpg.png)
 
