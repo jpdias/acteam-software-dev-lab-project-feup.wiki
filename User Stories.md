@@ -16,7 +16,7 @@
 * **US1-3** - As a **visitor** I want to be able to login by using my email and password so that I can access my account.
 * **US2-1** - As a **member** I want to logout so that I can exit safely from the system.
 * **US2-7** - As a **member** I want to reset my password by indicating my email so that I can recovery my account.
-* **US3-10** - As a **organizationAdmin** I want to reset my password by indicating my email so that I can recovery my account.
+* **US3-12** - As a **organizationAdmin** I want to reset my password by indicating my email so that I can recovery my account.
 
 
 **Administration: **
@@ -32,7 +32,8 @@
 * **US3-8** - As an **organizationAdmin** I want to add restrictions of profiles to my events so that only people that I find adequate can enroll.
 * **US3-6** - As an **organizationAdmin** I want to be able to promote my events and/or organization by sending a request  to the system administration team so that I can get access to a larger audience.
 * **US4-1** - As an **administrator** I want to be able to accept a promotional request so that I can add to the promoted list of events/organizations.
-
+* **US3-13** As an **organizationAdmin** I want to be able to see organization events on the organization page.
+* **US2-9** As an **member** I want to be able to see organization events on the organization page.
 
 **Recruitment Stages: **
 
@@ -58,7 +59,7 @@
 
 * **US0-1** - As a **user** I want to see organizations' profiles so that I  can learn about them and what they provide.
 * **US0-2** - As a **user** I want to be able search for organizations or for a category so that I can be aware of which are in the system. 
-
+* **US3-11** - As an **organizationAdmnin** I want to be able to search users.
 
 
 
