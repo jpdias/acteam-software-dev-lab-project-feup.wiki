@@ -7,6 +7,7 @@
 * [[Technologies]]
 * [[Architecture]]
 * [[Mockups]]
+* [[Run and deploy]]
 
 # Acteam #
 
