@@ -36,7 +36,7 @@ Then to run and develop locally you can do on console:
 grunt
 
 ```
-- This will run the *default* *grunt* configuration witch runs the *node* server and the *watch* module that is like *nodemon* but a little more powerful.
+- This will run the *default* *grunt* configuration which runs the *node* server and the *watch* module that is like *nodemon* but a little more powerful.
 
 To deploy to the heroku app server:
 
@@ -46,6 +46,6 @@ To deploy to the heroku app server:
 grunt deploy
 
 ```
-- This will run the *deploy* *grunt* configuration witch runs the *node* server, then runs the unit tests and if everything is successfully pushes to the *deploy branch* and to the *heroku* app server.
+- This will run the *deploy* *grunt* configuration which runs the *node* server, then runs the unit tests and if everything is successful pushes to the *deploy branch* and to the *heroku* app server.
 
 ## The server is running on: [https://acteam.herokuapp.com/](https://acteam.herokuapp.com/) ##
