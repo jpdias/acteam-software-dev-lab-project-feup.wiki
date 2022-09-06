@@ -12,7 +12,3 @@
 *Developer:* José Pedro Vieira de Carvalho Pinto - ei12164@fe.up.pt
 
 *Developer:* João de Sá Balão Calisto Correia - ei12159@fe.up.pt
-
-## PivotalTracker ##
-
-### [*ldso-2014-T5.1*](https://www.pivotaltracker.com/s/projects/1172816) ###
