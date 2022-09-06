@@ -1,4 +1,4 @@
-![Scrum_process.png](https://bitbucket.org/repo/jbM4Mn/images/3223583843-Scrum_process.png)
+![image](https://user-images.githubusercontent.com/3944845/188639729-515347d8-2809-4f1c-bd24-c5e5c5b46935.png)
 
 We are using Scrum to help with the project development due to the fact that it is a simple framework for effective team collaboration on complex projects.
 
