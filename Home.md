@@ -12,7 +12,7 @@
 
 # Acteam #
 
-![acteam.png](https://bitbucket.org/repo/jbM4Mn/images/2014040712-acteam.png)
+![image](https://user-images.githubusercontent.com/3944845/188637573-fe33d108-e0f8-4bdf-9724-3ed32413eb64.png)
 
 ##  Project Framing ##
 
