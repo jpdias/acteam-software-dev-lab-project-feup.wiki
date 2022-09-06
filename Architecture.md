@@ -1,7 +1,8 @@
 ## Structural Diagram ##
 
-![Structure Diagram](https://bitbucket.org/repo/jbM4Mn/images/2415163773-global.png)
+
+![2415163773-global](https://user-images.githubusercontent.com/3944845/188639645-17baa013-a4fe-406b-bb32-68aeb6c3c5e7.png)
 
 ## Folder Schema ##
 
-![Folder schema](https://bitbucket.org/repo/jbM4Mn/images/1716444914-Drawing5.png)
+![1716444914-Drawing5](https://user-images.githubusercontent.com/3944845/188639665-921223f5-d279-431b-bbe2-152eafff1bad.png)
