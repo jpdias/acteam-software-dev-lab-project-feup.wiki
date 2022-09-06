@@ -9,7 +9,7 @@
 ## User Stories ##
 
 
-**Authentication: **
+### Authentication:
 
 * **US1-1** - As a **visitor** I want to create a members account indicating my name, my email, a password, my date of birth and my gender so that I can get access to the membership's features.
 * **US1-2** - As a **visitor** I want to create an organizations account indicating its name, address, phone number, password and email so that I can get access to the features of having an organization account.
@@ -19,13 +19,13 @@
 * **US3-12** - As a **organizationAdmin** I want to reset my password by indicating my email so that I can recovery my account.
 
 
-**Administration: **
+### Administration:  
 
 * **US4-2** - As an **administrator** I want to validate an organization account so that I can guarantee it is authentic.
 * **US4-3** - As an **administrator** I want to be able to delete accounts that fail to follow the website rules so that I can make the application more reliable.
 
 
-**Events: **
+### Events: 
 
 * **US2-3** - As a **member** I want to be able to apply to an organization's sporadic event so that I can get a chance to be apart of that event.
 * **US3-1** - As an **organizationAdmin** I want to create events with information regarding the events' name and its schedule, so that I will be able to find volunteers for that event.
@@ -43,7 +43,7 @@
 * **US3-4** - As an **organizationAdmin** I want to view and accept/reject an enrollment so that I can see if the candidate is suitable for being part of the team.
 
 
-**Profile Management: **
+### Profile Management: 
 
 * **US2-4** - As a **member** I want to annex my curriculum so that I can show my skills.
 * **US2-5** - As a **member** I want to edit my profiles' information so that I can customize it.
@@ -55,7 +55,7 @@
 * **US3-10** - As a **organizationAdmin** I want to view my organization profile so that I can see it.
 
 
-**Searching: **
+### Searching: 
 
 * **US0-1** - As a **user** I want to see organizations' profiles so that I  can learn about them and what they provide.
 * **US0-2** - As a **user** I want to be able search for organizations or for a category so that I can be aware of which are in the system. 
