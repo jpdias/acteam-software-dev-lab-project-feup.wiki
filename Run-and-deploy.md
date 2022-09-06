@@ -47,5 +47,3 @@ grunt deploy
 
 ```
 - This will run the *deploy* *grunt* configuration which runs the *node* server, then runs the unit tests and if everything is successful pushes to the *deploy branch* and to the *heroku* app server.
-
-## The server is running on: [https://acteam.herokuapp.com/](https://acteam.herokuapp.com/) ##
